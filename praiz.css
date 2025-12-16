@@ -1,0 +1,10 @@
+body {font-style: italic;}
+padding: 30px;
+header {background: #10bb91;
+padding: 25px;
+border-radius: 10px;}
+button {
+padding: 12px 25px;
+cursor: pointer;    
+border:5px solid black;
+background: darkblue
